@@ -1,16 +1,15 @@
-# trivia
+# Trivia
 
-A new Flutter project.
+Flutter quiz interface with category and question models. The configuration screen lives in `lib/presentation/screens/trivia_config_screen.dart`. Service contracts are in `lib/domain/services/` and the API adapters in `lib/infrastructure/trivia/`.
 
-## Getting Started
+## Development
 
-This project is a starting point for a Flutter application.
+Use Flutter with Dart 3.1.2 or newer within the Dart 3 line. Connect a device or start an emulator, then run the following commands from the repository root.
 
-A few resources to get you started if this is your first Flutter project:
+```sh
+flutter pub get
+flutter analyze
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Open the configuration screen and check that the category selector loads. For network issues, inspect the endpoint configuration under `lib/infrastructure/trivia/config/` and the response models under `lib/infrastructure/trivia/models/`.
